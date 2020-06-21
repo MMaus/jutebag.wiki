@@ -1,4 +1,4 @@
-Jutebag.IO
+# Jutebag.IO
 
 Jutebag is a toy project with the intent to build a nice yet simplistic shopping cart experience. For this, I intend to apply as many techniques as I can do (given there is at least some sense in applying them).
 
