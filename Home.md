@@ -7,4 +7,8 @@ It is intended to be hosted on some docker-based cloud platform.
 
 # Current state
 
-As of today there is a rewrite of the web front end (using vue3 and vue-cli) ongoing. The next commit will be a major change in the repo, either setting up a big monorepo for everything or just the main backed or the frontend - tbd.
+There is a repository split: The web frontend has been rewritten in vue2 with vue-cli and typescript => will become a separate repository.
+The web frontent development won't be continued on this repo.
+
+### outdated state info
+As of today there is a rewrite of the web front end (using vue3 and vue-cli) ongoing. The next commit will be a major change in the repo, either setting up a big monorepo for everything or just the main backed or the frontend - tbd.-
