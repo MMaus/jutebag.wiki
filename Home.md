@@ -7,7 +7,9 @@ It is intended to be hosted on some docker-based cloud platform.
 
 # Current state
 
-There is a repository split: The web frontend has been rewritten in vue2 with vue-cli and typescript => will become a separate repository.
+There is a repository split: The web frontend has been rewritten in vue2 with vue-cli and typescript => will become a separate repository
+[here](https://github.com/MMaus/jutebag-ts)
+
 The web frontent development won't be continued on this repo.
 
 ### outdated state info
